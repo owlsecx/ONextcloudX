@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=ONextcloudX
+GenericName=Offline Nextcloud / ownCloud Config Auditor
+Comment=Offline Nextcloud / ownCloud configuration auditor — config.php (safe PHP parse), trusted domains, HTTPS, auth, secrets, DB, data dir, sharing, apps, perms; CWE/ATT&CK, A–F grade & SARIF
+Exec=x-terminal-emulator -e bash -c "ONextcloudX; echo; read -n1 -r -p 'Press any key to close...'"
+Icon=/usr/share/icons/Owl.png
+Terminal=false
+Categories=OScan;
+Keywords=ONextcloudX;owlsec;nextcloud;owncloud;config.php;occ;webdav;audit;
+StartupNotify=true
