@@ -19,8 +19,7 @@ config.php (safe PHP parse) · trusted domains · HTTPS · auth · secrets · DB
 
 ---
 
-> ⚠️ **AUTHORISED SECURITY TESTING USE ONLY.** Audit only instances you own or are
-> explicitly permitted to assess.
+> ⚠️ **AUTHORISED USE ONLY** — Audit only instances you own or are explicitly permitted to assess. Unauthorised use is illegal.
 
 ## 📌 Overview
 
@@ -61,6 +60,12 @@ plus the `occ` / permission commands to fix it — all offline.
 - **Exports** — TXT / Markdown / JSON / CSV / SARIF, `--fail-on` CI gate
 - **Hardened templates** (`--template`), rule catalogue, **self-test** (`--demo`)
 - Interactive menu-driven TUI and a full non-interactive CLI
+
+## ⚙️ Requirements
+
+- **Linux**
+- Prebuilt binary: nothing else needed
+- From source: Python 3.8+, standard library only
 
 ## 📥 Install
 
