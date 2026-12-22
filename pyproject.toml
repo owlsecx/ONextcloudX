@@ -8,7 +8,7 @@ version = "1.0"
 description = "Offline Nextcloud / ownCloud configuration auditor — a safe PHP array-literal parser reads config.php without executing it (plus occ dumps and app lists), then checks trusted domains / HTTPS, auth & sessions, secrets, database, data directory, logging, SSRF / app store, sharing, cache, mail, apps & integrity, webroot and permissions with CWE/ATT&CK, A–F grade and SARIF export"
 readme = "README.md"
 requires-python = ">=3.8"
-license = { text = "GPL-3.0" }
+license = { text = "GPL-3.0-only" }
 authors = [{ name = "khaled.s.haddad" }]
 keywords = ["nextcloud", "owncloud", "config.php", "occ", "webdav", "audit", "sarif", "owlsec"]
 classifiers = [
